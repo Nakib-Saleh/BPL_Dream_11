@@ -1,0 +1,112 @@
+[
+    {
+      "id": 1,
+      "name": "Virat Kohli",
+      "country": "India",
+      "role": "Batsman",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm medium",
+      "rating": 95,
+      "price": 1900000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319946.png"
+    },
+    {
+      "id": 2,
+      "name": "Steve Smith",
+      "country": "Australia",
+      "role": "Batsman",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm leg spin",
+      "rating": 92,
+      "price": 1800000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319947.png"
+    },
+    {
+      "id": 3,
+      "name": "Kane Williamson",
+      "country": "New Zealand",
+      "role": "Batsman",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm off spin",
+      "rating": 91,
+      "price": 1750000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319948.png"
+    },
+    {
+      "id": 4,
+      "name": "Joe Root",
+      "country": "England",
+      "role": "Batsman",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm off spin",
+      "rating": 90,
+      "price": 1700000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319949.png"
+    },
+    {
+      "id": 5,
+      "name": "Jasprit Bumrah",
+      "country": "India",
+      "role": "Bowler",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "rating": 94,
+      "price": 2000000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319950.png"
+    },
+    {
+      "id": 6,
+      "name": "Pat Cummins",
+      "country": "Australia",
+      "role": "Bowler",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "rating": 93,
+      "price": 1950000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319951.png"
+    },
+    {
+      "id": 7,
+      "name": "Trent Boult",
+      "country": "New Zealand",
+      "role": "Bowler",
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Left-arm fast medium",
+      "rating": 91,
+      "price": 1850000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319952.png"
+    },
+    {
+      "id": 8,
+      "name": "Ben Stokes",
+      "country": "England",
+      "role": "All Rounder",
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Right-arm fast medium",
+      "rating": 96,
+      "price": 2100000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319953.png"
+    },
+    {
+      "id": 9,
+      "name": "Hardik Pandya",
+      "country": "India",
+      "role": "All Rounder",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast medium",
+      "rating": 89,
+      "price": 1600000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319954.png"
+    },
+    {
+      "id": 10,
+      "name": "Rashid Khan",
+      "country": "Afghanistan",
+      "role": "All Rounder",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm leg spin",
+      "rating": 97,
+      "price": 2200000,
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320,q_50/lsci/db/PICTURES/CMS/319900/319955.png"
+    }
+]
